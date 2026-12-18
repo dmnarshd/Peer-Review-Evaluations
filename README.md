@@ -51,6 +51,3 @@ A comprehensive Microsoft Access database system designed to manage faculty peer
 - `Dabase.accdb` — Microsoft Access database file (if included)
 - `screenshots/` — System screenshots
 
-## Course
-MISY 3331 — Advanced Database Systems
-Prince Mohammad Bin Fahd University
